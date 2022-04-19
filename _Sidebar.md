@@ -8,10 +8,11 @@
         2. [Red, Green, Refactoring with CleanCode](https://davi06000.tistory.com/138?category=925226)  
         3. [In-memory test를 위한 mocking](https://davi06000.tistory.com/139?category=925226)  
 2. [**CleanCode에 따른 convention**](https://github.com/hyun06000/go-backend-with-cleancode-and-tdd/wiki/CleanCode%EC%97%90-%EB%94%B0%EB%A5%B8-convention)
-    1. Variable  
+    * Variable  
         1. Common Naming Convention  
         2. Slices and Array
         3. Pointer  
-    2. Function  
+    * Function  
         1. Common Naming Convention  
-        2. Implementation
+        2. Argument and Return
+        3. Implementation
