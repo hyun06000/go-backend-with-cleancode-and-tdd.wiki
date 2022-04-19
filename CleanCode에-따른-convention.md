@@ -5,20 +5,21 @@ Green을 지속적으로 만족하면서 동시에 더 가독성이 높고 협�
 아닐 것입니다. 하지만 이 규칙을 최대한 만족하는 코드를 작성함으로 함께 규칙을 공유하는  
 팀에서는 더 효율적이고 생산적인 활동이 가능할 것입니다.  
 
-## Variable
+## 1. Variable
+### 1. Common Naming Convention
 1. 변수 명에서는 맥락을 이용하여 형을 구분 할 수 있게 하고 명시하지 않는다.  
 2. 변수를 생성할 때는 선언적 방식보다 명시적 방식을 사용한다.
 3. 변수 이름은 명사로 시작한다.  
-### Slices and Array
+### 2. Slices and Array
   1. Slices와 Array는 이름으로 구분하지 않고 마지막에 List로 통일하여 명시한다.
-### Pointer
+### 3. Pointer
   1. pointer의 경우 변수 명의 마지막에 Pointer임을 명시한다.  
-### Struct, Method and Interface
+### 4. Struct, Method and Interface
   1. 구조체나 인터페이스를 지정해 줄 경우 struct와 interface를 마지막에 명시하여 구분한다.
   2. 하나의 `.go`파일에 하나의 객체만을 정의한다. Struct와 Interface는 같은 파일에 정의될 수 있지만 각각 두 개 이상을 정의할 수 없다.
   3. `2.`가 만족 되는 경우에 한하여 하나의 `.go` 파일 내에서 객체의 별칭은 타입 맨 앞 글자 소문자로 통일하여 method를 선언한다.  
   
-## Function
+## 2. Function
   1. 함수명은 동사로 시작한다.  
   2. 함수 이름에서는 두 개의 동사구와 하나의 `And` 까지만 허용한다.  
   3. 함수의 인수는 3개를 넘기지 않도록 하고 필요할 경우 `Struct`로 묶어 관리한다.  
