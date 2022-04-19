@@ -1,5 +1,5 @@
 # Index
-1. [**TDD와 cleancode로 만들면서 배우면서 Golang backend**](https://github.com/hyun06000/go-backend-with-cleancode-and-tdd/wiki/TDD%EC%99%80-cleancode%EB%A1%9C-%EB%A7%8C%EB%93%A4%EB%A9%B4%EC%84%9C-%EB%B0%B0%EC%9A%B0%EB%A9%B4%EC%84%9C-Golang-backend)  
+1. [**블로그 포스팅**](https://github.com/hyun06000/go-backend-with-cleancode-and-tdd/wiki/TDD%EC%99%80-cleancode%EB%A1%9C-%EB%A7%8C%EB%93%A4%EB%A9%B4%EC%84%9C-%EB%B0%B0%EC%9A%B0%EB%A9%B4%EC%84%9C-Golang-backend)  
     * 맨땅에 헤딩하는 Go 백엔드  
         1. [API Tutorial : GET, POST](https://davi06000.tistory.com/135?category=925226)  
         2. [JSON data parsing](https://davi06000.tistory.com/136?category=925226)  
