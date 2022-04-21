@@ -12,9 +12,7 @@ Green을 지속적으로 만족하면서 동시에 더 가독성이 높고 협�
 3. 변수 이름은 명사로 시작한다.  
 ### 2. Slices and Array
   1. Slices와 Array는 이름으로 구분하지 않고 마지막에 List로 통일하여 명시한다.
-### 3. Pointer
-  1. pointer의 경우 변수 명의 마지막에 Pointer임을 명시한다.  
-### 4. Struct, Method and Interface
+### 3. Struct, Method and Interface
   1. 구조체나 인터페이스를 지정해 줄 경우 struct와 interface를 마지막에 명시하여 구분한다.
   2. 하나의 `.go`파일에 하나의 객체만을 정의한다. Struct와 Interface는 같은 파일에 정의될 수 있지만 각각 두 개 이상을 정의할 수 없다.
   3. `2.`가 만족 되는 경우에 한하여 하나의 `.go` 파일 내에서 객체의 별칭은 타입 맨 앞 글자 소문자로 통일하여 method를 선언한다.  
