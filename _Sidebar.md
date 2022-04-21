@@ -12,7 +12,6 @@
     * Variable  
         1. Common Naming Convention  
         2. Slices and Array
-        3. Pointer  
     * Function  
         1. Common Naming Convention  
         2. Argument and Return
