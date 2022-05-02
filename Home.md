@@ -11,6 +11,7 @@ GO언어를 이용한 서버 빌드와 GO언어가 가진 특성들을 이해하
 ## Test Driven Development  
 [TDD와 cleancode로 만들면서 배우면서 Golang backend](https://davi06000.tistory.com/137?category=925226) 시리즈를 포스팅하며 테스트를 어떻게 적용하는지 명시합니다.  
 [Code Climate](https://codeclimate.com/github/hyun06000/go-backend-with-cleancode-and-tdd) 을 통해 Maintainability와 Test Coverage를 기록하고 관리합니다.
+Code Climate는 Github actions로 연동하여 Continuous Integration이 적용되도록 운영하고 있습니다.
 
 ## Reference
 TDD를 통해 서버를 빌드하는 과정은 [Learn Go With Tests](https://quii.gitbook.io/learn-go-with-tests/)를 참고하여 진행합니다.  
