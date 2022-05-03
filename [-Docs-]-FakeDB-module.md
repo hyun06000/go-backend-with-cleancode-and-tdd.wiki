@@ -1,0 +1,19 @@
+# Introduction
+FakeDB는 HTTP서버의 기능 중 Database 연동 기능을 In-memory Test하기 위해 만들어진 모듈입니다. FakeDB를 이용하면 개발 단계에서 따로 DB를 올리고 격리할 필요 없이 Go의 `testing`모듈을 통해 DB와의 연동을 test하고 높은 수준의 프로젝트 coverage를 유지할 수 있습니다.
+  
+FakeDB 객체는 쿼리를 입력 받아 MySQL과 유사하게 동작하도록 설계되었습니다. `fakedb`모듈을 `import`하여 사용할 수 있고 사용에 관한 예시 코드는 `fakeDB_test.go`를 통해 확인할 수 있습니다.
+
+## Quick Guide
+`InitFakeDB()` 함수를 통해 객체를 생성할 수 있습니다.  
+```
+fakedb := InitFakeDB()
+```
+  
+이렇게 생성된 객체는 `fakedb.Query()`메소드를 이용해 쿼리를 분석하게 할 수 있습니다. 입력으로 주어지는 query는 `string`타입이어야 합니다.
+```
+var q string = "CREATE DATABASE FakeDB"
+db_msg := fakedb.Query("CREATE DATABASE " + fakedbName)
+```
+  
+`fakedb.Query()`메소드는 `DBMessage` 타입의 결과를 반환합니다. 이 결과에는 테스트 분석에 필요한 여러 정보들이 함께 들어 있어 원하는 정보를 추출하여 분석합니다. 자세한 부분은 `fakeDB_Message.go` 파일의 [내용](https://github.com/hyun06000/go-backend-with-cleancode-and-tdd/blob/main/fakeDB/fakeDB_Message.go)을 통해 확인할 수 있습니다.
+  
