@@ -41,7 +41,7 @@ Column := Table[ColumnName("ColumnName")]
 2. CREATE
     1. DATABASE `database name`
         > `<database name>`의 이름을 가진 Database를 생성한다.
-    2. TABLE `<table name>`
+    2. TABLE `<table name>` (`<column name>` string, `<column name>` string, ...)
         > 현재 Database에 `<table name>`의 이름을 가진 Table을 생성한다.
   
 3. USE <database name>
