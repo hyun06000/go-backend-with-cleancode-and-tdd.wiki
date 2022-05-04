@@ -14,5 +14,9 @@
         2. Slices and Array
     * Function  
         1. Common Naming Convention  
-        2. Argument and Return
-        3. Implementation
+        2. Argument and Return  
+        3. Implementation  
+3. [**FakeDB**](https://github.com/hyun06000/go-backend-with-cleancode-and-tdd/wiki/%5B-Docs-%5D-FakeDB-module)
+    * Introduction
+    * Quick Guide
+    * Query String
