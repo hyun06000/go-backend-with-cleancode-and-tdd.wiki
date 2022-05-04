@@ -47,9 +47,11 @@ Column := Table[ColumnName("ColumnName")]
 3. USE <database name>
     > 현재 Database를 `<database name>`으로 변경한다.
   
-4. INSERT INTO `<table name>`(`<column name>` string, `<column name>` string, ...) VALUES (`<content>`, `<content>`, ...)
+4. INSERT INTO `<table name>`(`<column name>` string, `<column name>` int, ...) VALUES (`<content>`, `<content>`, ...)
     > 현재 Database중 `<table name>`을 이름으로 가지는 Table의 해당 Column에 `<content>`를 추가한다.
   
-5. SELECT * FROM `<table name>`
-    > 현재 Database중 `<table name>`을 이름으로 가지는 Table의 모든 내용을 출력한다.
-    
+5. SELECT
+    1. * FROM `<table name>`
+        > 현재 Database중 `<table name>`을 이름으로 가지는 Table의 모든 내용을 출력한다.
+    2. `<column name 1>` FROM `<table name>` `<column name 2> = <content>`
+        > `<column name 2> = <content>`의 조건을 만족하는 행을 찾아 `<column name 1>`의 값을 반환한다.
